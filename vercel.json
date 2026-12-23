@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "ignoreCommand": "git rev-parse --verify -q HEAD^ >/dev/null || exit 1; git diff --quiet HEAD^ HEAD -- . ':!README.md'",
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800" },
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+    ] }
+  ]
+}
